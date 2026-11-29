@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fivsera is a multi-category ecommerce demonstration website.">
+<meta name="theme-color" content="#245b50"><title>Shop | Fivsera</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div class="topbar">Thoughtful finds for everyday life</div>
+<header class="site-header"><div class="container nav">
+<a class="logo" href="index.html" aria-label="Fivsera home">fivsera<span>.</span></a>
+<button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="navlinks" aria-label="Main navigation">
+<a href="shop.html">Shop</a><a href="shop.html?category=electronics">Electronics</a><a href="forms.html">Lead forms</a><a href="wishlist.html">Wishlist</a><a href="about.html">About Fivsera</a>
+</nav><div class="nav-actions"><a class="cart-link" href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a></div>
+</div></header><main>
+<section class="page-hero"><div class="container"><div class="eyebrow">The collection</div><h1>Shop all products</h1><p>Browse 25 sample products across five categories. Search, filter and sort the catalog.</p></div></section>
+<section class="section" style="padding-top:10px"><div class="container"><div class="toolbar">
+<input class="field search-field" type="search" id="product-search" placeholder="Search products or brands…" aria-label="Search products">
+<select id="category-filter" aria-label="Filter by category"><option value="">All categories</option><option value="electronics">Electronics</option><option value="fashion">Fashion</option><option value="home-living">Home & Living</option><option value="beauty-personal-care">Beauty & Personal Care</option><option value="sports-fitness">Sports & Fitness</option></select>
+<select id="sort-products" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A to Z</option></select><span class="muted" id="product-result-count" aria-live="polite"></span>
+</div><div class="product-grid" id="shop-products" data-product-grid></div><div class="empty-state" id="no-products" hidden><div class="emoji">⌕</div><h2>No products found</h2><p class="muted">Try a different search term or category.</p><button class="btn secondary" id="clear-filters">Clear filters</button></div></div></section>
+</main>
+<footer class="footer"><div class="container"><div class="footer-grid">
+<div><a class="logo" style="color:#fff" href="index.html">fivsera<span>.</span></a><p>A curated multi-category collection spanning technology, style, home, personal care and fitness.</p></div>
+<div><h3>Explore</h3><a href="shop.html">All products</a><a href="shop.html?category=fashion">Fashion</a><a href="shop.html?category=sports-fitness">Sports & Fitness</a></div>
+<div><h3>Business forms</h3><a href="university.html">University admissions</a><a href="hospital.html">Appointments</a><a href="demo.html">Request a demo</a><a href="quote.html">Request a quote</a></div>
+<div><h3>Support</h3><a href="contact.html">Contact</a><a href="newsletter.html">Newsletter</a><a href="faq.html">FAQ</a><a href="about.html">About Fivsera</a></div>
+</div><div class="footer-bottom"><span>© 2026 Fivsera. Fictional demo brand.</span><span>Test data only · No real transactions</span></div></div></footer>
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie preferences"><strong>Privacy preferences</strong><p class="muted" style="margin:5px 0">This demonstration website does not currently load analytics or advertising tags.</p><div class="cookie-actions"><button class="btn small" data-consent="all">Accept all</button><button class="btn secondary small" data-consent="necessary">Reject optional</button><button class="btn ghost small" data-consent="custom">Customize (demo)</button></div></div>
+
+<script src="js/products.js" defer></script><script src="js/main.js" defer></script></body></html>
