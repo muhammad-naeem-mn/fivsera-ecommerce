@@ -1,0 +1,278 @@
+window.PRODUCTS = [
+  {
+    "id": "EL-001",
+    "name": "Nova Wireless Headphones",
+    "category": "Electronics",
+    "brand": "NovaSound",
+    "price": 79.0,
+    "description": "Over-ear wireless headphones with cushioned ear cups, clear calls and long battery life.",
+    "swatch": "#66758c",
+    "categorySlug": "electronics",
+    "imageLabel": "Nova Wireless Headphones"
+  },
+  {
+    "id": "EL-002",
+    "name": "Pulse Smart Watch",
+    "category": "Electronics",
+    "brand": "PulseTech",
+    "price": 119.0,
+    "description": "A versatile smartwatch concept with activity summaries, notifications and interchangeable straps.",
+    "swatch": "#4e6a61",
+    "categorySlug": "electronics",
+    "imageLabel": "Pulse Smart Watch"
+  },
+  {
+    "id": "EL-003",
+    "name": "Arc Bluetooth Speaker",
+    "category": "Electronics",
+    "brand": "ArcAudio",
+    "price": 49.0,
+    "description": "Portable Bluetooth speaker concept with balanced sound and a compact travel-friendly design.",
+    "swatch": "#b06c4e",
+    "categorySlug": "electronics",
+    "imageLabel": "Arc Bluetooth Speaker"
+  },
+  {
+    "id": "EL-004",
+    "name": "Lumen Desk Lamp",
+    "category": "Electronics",
+    "brand": "LumenWorks",
+    "price": 36.0,
+    "description": "Adjustable LED desk lamp with three brightness settings for work and study.",
+    "swatch": "#d3a45d",
+    "categorySlug": "electronics",
+    "imageLabel": "Lumen Desk Lamp"
+  },
+  {
+    "id": "EL-005",
+    "name": "Aero Wireless Mouse",
+    "category": "Electronics",
+    "brand": "AeroGear",
+    "price": 28.0,
+    "description": "Ergonomic wireless mouse with adjustable sensitivity and a quiet click mechanism.",
+    "swatch": "#687b8a",
+    "categorySlug": "electronics",
+    "imageLabel": "Aero Wireless Mouse"
+  },
+  {
+    "id": "FA-001",
+    "name": "Everyday Cotton Shirt",
+    "category": "Fashion",
+    "brand": "Northline",
+    "price": 32.0,
+    "description": "A relaxed-fit cotton shirt designed for everyday layering and easy care.",
+    "swatch": "#9d806d",
+    "categorySlug": "fashion",
+    "imageLabel": "Everyday Cotton Shirt"
+  },
+  {
+    "id": "FA-002",
+    "name": "Essential Canvas Tote",
+    "category": "Fashion",
+    "brand": "Northline",
+    "price": 22.0,
+    "description": "A durable everyday canvas tote with an internal pocket and reinforced handles.",
+    "swatch": "#b9a58a",
+    "categorySlug": "fashion",
+    "imageLabel": "Essential Canvas Tote"
+  },
+  {
+    "id": "FA-003",
+    "name": "Classic Minimal Sneakers",
+    "category": "Fashion",
+    "brand": "Stride Co.",
+    "price": 68.0,
+    "description": "Clean low-top sneakers with a cushioned footbed and versatile styling.",
+    "swatch": "#d2c9b8",
+    "categorySlug": "fashion",
+    "imageLabel": "Classic Minimal Sneakers"
+  },
+  {
+    "id": "FA-004",
+    "name": "Commuter Backpack",
+    "category": "Fashion",
+    "brand": "Roam Studio",
+    "price": 54.0,
+    "description": "A practical backpack with a padded laptop sleeve and organized storage.",
+    "swatch": "#66746d",
+    "categorySlug": "fashion",
+    "imageLabel": "Commuter Backpack"
+  },
+  {
+    "id": "FA-005",
+    "name": "Everyday Analog Watch",
+    "category": "Fashion",
+    "brand": "Meridian",
+    "price": 85.0,
+    "description": "A minimal analog watch concept with a clean dial and adjustable strap.",
+    "swatch": "#8c7767",
+    "categorySlug": "fashion",
+    "imageLabel": "Everyday Analog Watch"
+  },
+  {
+    "id": "HM-001",
+    "name": "Ceramic Pour-Over Set",
+    "category": "Home & Living",
+    "brand": "Form & Field",
+    "price": 34.0,
+    "description": "A ceramic pour-over coffee set for a simple, considered morning routine.",
+    "swatch": "#c18f70",
+    "categorySlug": "home-living",
+    "imageLabel": "Ceramic Pour-Over Set"
+  },
+  {
+    "id": "HM-002",
+    "name": "Soft Knit Throw",
+    "category": "Home & Living",
+    "brand": "Hearthside",
+    "price": 58.0,
+    "description": "A soft textured throw blanket for adding warmth to a reading nook or sofa.",
+    "swatch": "#8b9a91",
+    "categorySlug": "home-living",
+    "imageLabel": "Soft Knit Throw"
+  },
+  {
+    "id": "HM-003",
+    "name": "Glass Water Carafe",
+    "category": "Home & Living",
+    "brand": "Clearform",
+    "price": 26.0,
+    "description": "A clean-lined glass carafe for a desk, dining table or bedside.",
+    "swatch": "#8da8a8",
+    "categorySlug": "home-living",
+    "imageLabel": "Glass Water Carafe"
+  },
+  {
+    "id": "HM-004",
+    "name": "Oak Desk Organizer",
+    "category": "Home & Living",
+    "brand": "Form & Field",
+    "price": 31.0,
+    "description": "A compact organizer concept for keeping everyday desk essentials together.",
+    "swatch": "#a77b54",
+    "categorySlug": "home-living",
+    "imageLabel": "Oak Desk Organizer"
+  },
+  {
+    "id": "HM-005",
+    "name": "Linen Cushion Cover",
+    "category": "Home & Living",
+    "brand": "Hearthside",
+    "price": 24.0,
+    "description": "A breathable linen-blend cushion cover with a subtle woven texture.",
+    "swatch": "#b5a18e",
+    "categorySlug": "home-living",
+    "imageLabel": "Linen Cushion Cover"
+  },
+  {
+    "id": "BP-001",
+    "name": "Daily Hydration Bottle",
+    "category": "Beauty & Personal Care",
+    "brand": "Kindred",
+    "price": 19.0,
+    "description": "A reusable bottle designed to make everyday hydration easy to remember.",
+    "swatch": "#7e9c9b",
+    "categorySlug": "beauty-personal-care",
+    "imageLabel": "Daily Hydration Bottle"
+  },
+  {
+    "id": "BP-002",
+    "name": "Travel Care Kit",
+    "category": "Beauty & Personal Care",
+    "brand": "Kindred",
+    "price": 27.0,
+    "description": "A compact travel organizer with reusable containers for personal-care essentials.",
+    "swatch": "#c49a83",
+    "categorySlug": "beauty-personal-care",
+    "imageLabel": "Travel Care Kit"
+  },
+  {
+    "id": "BP-003",
+    "name": "Soft Cotton Face Towels",
+    "category": "Beauty & Personal Care",
+    "brand": "PureForm",
+    "price": 16.0,
+    "description": "A set of soft cotton face towels for a simple daily routine.",
+    "swatch": "#b9aaa0",
+    "categorySlug": "beauty-personal-care",
+    "imageLabel": "Soft Cotton Face Towels"
+  },
+  {
+    "id": "BP-004",
+    "name": "Calm Room Diffuser",
+    "category": "Beauty & Personal Care",
+    "brand": "Stillwell",
+    "price": 39.0,
+    "description": "A minimalist home diffuser concept. No fragrance or health claims are made.",
+    "swatch": "#a7a18b",
+    "categorySlug": "beauty-personal-care",
+    "imageLabel": "Calm Room Diffuser"
+  },
+  {
+    "id": "BP-005",
+    "name": "Everyday Grooming Pouch",
+    "category": "Beauty & Personal Care",
+    "brand": "Kindred",
+    "price": 23.0,
+    "description": "A compact zip pouch for organizing everyday grooming accessories.",
+    "swatch": "#8d9a8e",
+    "categorySlug": "beauty-personal-care",
+    "imageLabel": "Everyday Grooming Pouch"
+  },
+  {
+    "id": "SP-001",
+    "name": "Flex Training Mat",
+    "category": "Sports & Fitness",
+    "brand": "Motion Lab",
+    "price": 42.0,
+    "description": "A supportive exercise mat for general stretching and movement practice.",
+    "swatch": "#6c8b80",
+    "categorySlug": "sports-fitness",
+    "imageLabel": "Flex Training Mat"
+  },
+  {
+    "id": "SP-002",
+    "name": "Insulated Sports Bottle",
+    "category": "Sports & Fitness",
+    "brand": "Motion Lab",
+    "price": 25.0,
+    "description": "A reusable insulated bottle for carrying water during daily activities.",
+    "swatch": "#7292a4",
+    "categorySlug": "sports-fitness",
+    "imageLabel": "Insulated Sports Bottle"
+  },
+  {
+    "id": "SP-003",
+    "name": "Resistance Band Set",
+    "category": "Sports & Fitness",
+    "brand": "Motion Lab",
+    "price": 21.0,
+    "description": "A set of resistance bands in varied levels for general fitness routines.",
+    "swatch": "#b17c68",
+    "categorySlug": "sports-fitness",
+    "imageLabel": "Resistance Band Set"
+  },
+  {
+    "id": "SP-004",
+    "name": "Lightweight Gym Bag",
+    "category": "Sports & Fitness",
+    "brand": "Stride Co.",
+    "price": 44.0,
+    "description": "A lightweight carry bag with a separate pocket for small essentials.",
+    "swatch": "#8c8277",
+    "categorySlug": "sports-fitness",
+    "imageLabel": "Lightweight Gym Bag"
+  },
+  {
+    "id": "SP-005",
+    "name": "Running Cap",
+    "category": "Sports & Fitness",
+    "brand": "Stride Co.",
+    "price": 18.0,
+    "description": "A breathable everyday cap with an adjustable fit.",
+    "swatch": "#687e91",
+    "categorySlug": "sports-fitness",
+    "imageLabel": "Running Cap"
+  }
+];
+    
